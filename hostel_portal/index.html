@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Hostel Complaint Portal</h1>
+
+    <nav>
+    <span>Dashboard</span>
+    <span>New Complaint</span>
+    <span>My Complaints</span>
+    <span>Notices</span>
+    <span>Logout</span>
+     </nav>
+
+        
+    </header>
+
+
+
+    <main>
+        <div class="stats">
+
+        <div class="total">
+            <p>Total Complaints</p>
+            <h2>12</h2>
+        </div>
+
+         <div class="pending">
+            <p>Pending</p>
+            <h2>12</h2>
+        </div>
+
+         <div class="progress">
+            <p>In Progress</p>
+            <h2>12</h2>
+        </div>
+
+         <div class="resolved">
+            <p>Resolved</p>
+            <h2>12</h2>
+        </div>
+
+        </div>
+
+
+
+
+         
+        
+        <div class="content">
+
+         <div class="form">
+            <h3>Submit a Complaint</h3>
+ 
+            <input type="text" placeholder="Room Number">
+
+            <select>
+                <option>Select Category</option>
+            </select>
+
+            <textarea placeholder="Describe the issue"></textarea>
+
+            <button>Submit Complaint</button>
+        </div>
+
+
+        <div class="complaint">
+            <h3>My Complaints</h3>
+            <table>
+                <tr>
+                    <th>Id</th>
+                    <th>Category</th>
+                    <th>Date</th>
+                    <th>Status</th> 
+                </tr>
+
+                <tr>
+                    <td>#C101</td>
+                    <td>Electrical</td>
+                    <td>Aug 10,2026</td>
+                    <td><span class="status-pending">Pending</span></td>
+
+                </tr>
+
+                <tr>
+                    <td>#C102</td>
+                    <td>Internet</td>
+                    <td>Aug 8,2026</td>
+                    <td><span class="status-progress">In Progress</span></td>
+
+                </tr>
+
+                 <tr>
+                    <td>#C103</td>
+                    <td>Plumbing</td>
+                    <td>Aug 2,2026</td>
+                    <td><span class="status-resolved">Resolved</span></td>
+
+                </tr>
+                 <tr>
+                    <td>#C104</td>
+                    <td>Furniture</td>
+                    <td>July 28,2026</td>
+                    <td><span class="status-resolved">Resolved</span></td>
+
+                </tr>
+
+            </table>
+        </div>
+
+        </div>
+
+    </main>
+
+    <footer>
+        <p> &copy; 2026 UIU Hostel Complaint Portal. All right Reserved</p>
+    </footer>
+    
+</body>
+</html>
