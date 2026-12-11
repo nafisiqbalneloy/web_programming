@@ -1,0 +1,122 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background-color: #f5f6fb;
+}
+
+/* HEADER */
+header {
+    background-color: white;
+    padding: 15px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h2 span {
+    color: #1c5297;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+header button {
+    background-color: #205bcb;
+    color: white;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 5px;
+}
+
+/* SIDEBAR */
+.layout {
+    display: flex;
+}
+
+.sidebar {
+    width: 220px;
+    padding: 20px;
+    background-color: #f5f6fb;
+}
+
+.filter-box {
+    background-color: white;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+}
+
+.filter-box h4 {
+    border-bottom: 1px solid lightgray;
+    padding-bottom: 10px;
+}
+
+.filter-box label {
+    display: block;
+    margin-bottom: 10px;
+}
+
+/* MAIN CONTENT */
+main {
+    flex: 1;
+    padding: 20px;
+}
+
+.job-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* JOB CARDS */
+.jobs {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.job-card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* JOB BADGES */
+.fulltime {
+    background-color: #e2ebfa;
+    color: #205bcb;
+}
+
+.internship {
+    background-color: #fdecbe;
+    color: #9b7b0c;
+}
+
+.location {
+    background-color: #d6f2e7;
+    color: #246b50;
+}
+
+.remote {
+    background-color: #e2ebfa;
+    color: #205bcb;
+}
+
+.fulltime, .internship, .location, .remote {
+    padding: 5px 10px;
+    border-radius: 15px;
+}
+
+/* APPLY BUTTON */
+.job-card button {
+    background-color: #205bcb;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+}

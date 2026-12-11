@@ -1,0 +1,178 @@
+body{
+    margin: 0;
+    font-family: Arial;
+    background-color:#e4e7ed;
+}
+
+header{
+    background-color: rgb(2, 2, 48);
+    color: white;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav{
+    display: flex;
+    gap:25px;
+    align-items: center;
+
+}
+
+.user{
+    display: flex;
+    align-items: center;
+    gap: 25px
+}
+
+.user span:last-child{
+    background-color: blue;
+    padding: 8px;
+    border-radius: 50%;
+}
+
+.layout{
+    display: flex;
+}
+
+.sidebar{
+    width: 100px;
+    background-color: darkblue;
+    color: white;
+    padding: 20px;
+}
+
+.sidebar span{
+    display: block;
+    padding: 12px 0;
+}
+
+main{
+    flex: 1;
+}
+
+.projects{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 15px;
+    padding: 20px;
+}
+
+.project-card {
+    padding: 20px;
+    border-radius: 10px;
+    color: white;
+}
+
+.agriculture {
+    background-color: #2b3a6b;
+}
+
+.quantam {
+    background-color: #5c2e70;
+}
+
+.cities {
+    background-color: #193e4f;
+}
+
+
+.progress {
+    background-color: lightgray;
+    height: 8px;
+    border-radius: 10px;
+}
+
+.progress-fill {
+    width: 90%;
+    height: 100%;
+    background-color: #2fbd91;
+    border-radius: 10px;
+}
+
+main > h3 {
+    margin-left: 20px;
+}
+.grants{
+      margin: 0 20px;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap:12px;
+}
+
+
+
+.grant-card {
+    background-color: white;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+.grant-card p {
+    display: flex;
+    justify-content: space-between;
+}
+
+.status-review {
+    background-color: orange;
+    color: white;
+}
+
+.status-approved {
+    background-color: lightgreen;
+    color: green;
+}
+.status-review, .status-approved {
+    padding: 5px 10px;
+    border-radius: 15px;
+}
+
+
+.submission {
+    background-color: white;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 10px;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.form-grid label {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.abstract {
+    grid-column: span 2;
+}
+
+.form-grid input,
+.form-grid select,
+.form-grid textarea {
+    width: 100%;
+    padding: 8px;
+    box-sizing: border-box;
+    border: 1px solid lightgray;
+    border-radius: 5px;
+}
+
+.form-grid textarea {
+    height: 60px;
+    resize: none;
+}
+
+.submission button {
+    width: 100%;
+    background-color: #2b3a6b;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    margin-top: 15px;
+}

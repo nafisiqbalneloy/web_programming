@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UIU Residence</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER / NAVBAR -->
+    <header>
+        <h2>UIU Residence</h2>
+
+        <nav>
+            <span>Dashboard</span>
+            <span>Rooms</span>
+            <span>Residents</span>
+            <span>Payments</span>
+            <span>Support</span>
+        </nav>
+
+        <div class="user">
+            <span>R</span>
+            <span>Rahim</span>
+        </div>
+    </header>
+
+
+    <!-- MAIN CONTENT -->
+    <main>
+
+        <!-- STATISTICS CARDS -->
+        <div class="stats">
+
+            <div class="card blue">
+                <p>TOTAL ROOMS</p>
+                <h2>120</h2>
+            </div>
+
+            <div class="card orange">
+                <p>OCCUPIED</p>
+                <h2>93</h2>
+            </div>
+
+            <div class="card green">
+                <p>AVAILABLE</p>
+                <h2>27</h2>
+            </div>
+
+            <div class="card purple">
+                <p>PENDING REQUESTS</p>
+                <h2>14</h2>
+            </div>
+
+        </div>
+
+
+        <!-- ROOMS + APPLICATION -->
+        <div class="content">
+
+
+            <!-- AVAILABLE ROOMS -->
+            <div class="rooms">
+
+                <h3>Available Rooms</h3>
+
+                <!-- ROOM GRID -->
+                <div class="room-grid">
+
+
+                    <!-- ROOM 1 -->
+                    <div class="room-card">
+                        <h4>Room A-204</h4>
+                        <span class="double">Double</span>
+                        <p>Monthly Rent: 6,500/-</p>
+                        <button>Select Room</button>
+                    </div>
+
+
+                    <!-- ROOM 2 -->
+                    <div class="room-card">
+                        <h4>Room B-103</h4>
+                        <span class="single">Single</span>
+                        <p>Monthly Rent: 8,000/-</p>
+                        <button>Select Room</button>
+                    </div>
+
+
+                    <!-- ROOM 3 -->
+                    <div class="room-card">
+                        <h4>Room C-301</h4>
+                        <span class="double">Double</span>
+                        <p>Monthly Rent: 6,700/-</p>
+                        <button>Select Room</button>
+                    </div>
+
+
+                    <!-- ROOM 4 -->
+                    <div class="room-card">
+                        <h4>Room D-210</h4>
+                        <span class="triple">Triple</span>
+                        <p>Monthly Rent: 5,300/-</p>
+                        <button>Select Room</button>
+                    </div>
+
+
+                </div>
+            </div>
+
+
+            <!-- ROOM APPLICATION FORM -->
+            <div class="application">
+
+                <h3>Room Application</h3>
+
+                <label>Student Name
+                    <input type="text" placeholder="Enter name">
+                </label>
+
+                <label>Student ID
+                    <input type="text" placeholder="011XXXXXXXX">
+                </label>
+
+                <label>Department
+                    <select>
+                        <option>CSE</option>
+                        
+                    </select>
+                </label>
+
+                <label>Gender
+                    <select>
+                        <option>Male</option>
+                      
+                    </select>
+                </label>
+
+                <label>Room Type
+                    <select>
+                        <option>Single</option>
+                    </select>
+                </label>
+
+                <label>Move-in Date
+                    <input type="date">
+                </label>
+
+                <label>
+                    <input type="checkbox">
+                    I accept the residence policies.
+                </label>
+
+                <button>SUBMIT APPLICATION</button>
+                <button type="reset">RESET</button>
+
+            </div>
+
+
+        </div>
+
+    </main>
+
+</body>
+</html>

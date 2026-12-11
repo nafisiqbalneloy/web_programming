@@ -1,0 +1,186 @@
+
+/* BODY */
+body {
+    margin: 0;
+    font-family: Arial;
+    background-color: #e8eef5;
+}
+
+
+/* HEADER / NAVBAR */
+header {
+    background-color: #17477e;
+    color: white;
+    padding: 15px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* NAVIGATION */
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+/* USER PROFILE */
+.user {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.user span:first-child {
+    background-color: white;
+    color: #17477e;
+    padding: 10px;
+    border-radius: 50%;
+}
+
+
+/* MAIN CONTENT */
+main {
+    padding: 20px;
+}
+
+
+/* STATISTICS CARDS */
+.stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+/* COMMON CARD DESIGN */
+.card {
+    padding: 20px;
+    border-radius: 8px;
+    color: white;
+}
+
+/* CARD COLORS */
+.blue {
+    background-color: #17477e;
+}
+
+.orange {
+    background-color: #bf702b;
+}
+
+.green {
+    background-color: #278849;
+}
+
+.purple {
+    background-color: #76539e;
+}
+
+
+/* ROOMS + APPLICATION LAYOUT */
+.content {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+/* AVAILABLE ROOMS */
+.rooms {
+    background-color: white;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+
+/* FOUR ROOM CARDS */
+.room-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+}
+
+/* INDIVIDUAL ROOM CARD */
+.room-card {
+    background-color: #eff5fc;
+    padding: 12px;
+    border: 1px solid gray;
+    border-radius: 8px;
+}
+
+/* ROOM TYPE BADGES */
+.double {
+    background-color: #278849;
+    color: white;
+}
+
+.single {
+    background-color: #17477e;
+    color: white;
+}
+
+.triple {
+    background-color: #bf702b;
+    color: white;
+}
+
+.double, .single, .triple {
+    padding: 5px 10px;
+    border-radius: 15px;
+}
+
+/* SELECT ROOM BUTTON */
+.room-card button {
+    width: 100%;
+    background-color: #17477e;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+}
+
+
+/* ROOM APPLICATION FORM */
+.application {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+/* FORM LABELS */
+.application label {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    margin-bottom: 12px;
+}
+
+/* FORM INPUTS */
+.application input:not([type="checkbox"]),
+.application select {
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+    border: 1px solid lightgray;
+    border-radius: 5px;
+}
+
+/* CHECKBOX */
+.application input[type="checkbox"] {
+    width: auto;
+}
+
+/* FORM BUTTONS */
+.application button {
+    width: 100%;
+    padding: 10px;
+    background-color: #278849;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    margin-top: 8px;
+}
+
+/* RESET BUTTON */
+.application button[type="reset"] {
+    background-color: #dc5353;
+}
